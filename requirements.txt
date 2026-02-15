@@ -1,0 +1,6 @@
+streamlit==1.31.0
+requests==2.31.0
+pandas==2.2.0
+plotly==5.18.0
+extra-streamlit-components==0.1.70
+python-dotenv==1.0.1
